@@ -1,6 +1,7 @@
 # HYDRO-XM: Watershed-Scale Simulation of Sediment and Reactive Solute Transport Across Surface and Subsurface Domains
 
-AGU 2026, poster H31P-1166 (session H31P)
+AGU 2026, poster H31P-1166 (session H31P)\
+**Wednesday 9 December 2026, 08:30–12:00 PST · Moscone Center, San Francisco, Halls ABC (Poster Hall), board 1166**
 
 Jason Goulding¹, Menberu B. Meles², Scott A. Bradford², Jiří Šimůnek¹, Hoori Ajami¹,
 A T M Sakiur Rahman¹
@@ -9,6 +10,9 @@ A T M Sakiur Rahman¹
 Davis
 
 **[The poster (PDF)](HYDRO-XM_AGU26_poster.pdf)**
+
+HYDRO-XM couples KINEROS2, HYDRUS-1D and MODFLOW 6 into one watershed model;
+it is described in Meles et al. (2026), reference 1 below.
 
 ## Public release
 
