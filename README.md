@@ -10,6 +10,12 @@ Davis
 
 **[The poster (PDF)](HYDRO-XM_AGU26_poster.pdf)**
 
+## Public release
+
+HYDRO-XM is not yet publicly available. To be told by email when it is released,
+**[sign up here](https://forms.gle/77qaJiTckdzDGAek9)**. Your address is used for that announcement only.
+If the form does not open where you are, email jason.goulding@ucr.edu instead.
+
 Contact: jason.goulding@ucr.edu
 
 ## References
